@@ -1,5 +1,37 @@
-# 💫 About Me:
-# Hi, I'm Muhammed Asharudheen 👋<br><br>I’m an Integrated M.Tech Artificial Intelligence student at **VIT Bhopal (2021–2026)** with a deep interest in **Machine Learning, Deep Learning, and their applications in Astronomy and Space Technology**.  <br><br>🌌 My projects often merge AI with space sciences — from **predicting star sizes** and **segmenting lunar terrains** for rover safety, to **generating galaxy images** with advanced GANs. I’ve also worked on **solar flare prediction** using GOES-16 satellite data during my ML research internship.  <br><br> 🚀 What I Work On<br>- Machine Learning & Deep Learning (TensorFlow, PyTorch, scikit-learn)  <br>- AI for Astronomy & Space Science (prediction, segmentation, generative models)  <br>- Web apps with **FastAPI, Streamlit** for deploying ML models  <br>- Data visualization & analytics (Matplotlib, Seaborn, Power BI, Tableau)  <br><br> 🏆 Highlights<br>- **Machine Learning Research Intern @ Spartificial** – focused on solar flare prediction.  <br>- **Space Tech Intern @ India Space Lab** – training in CanSat, CubeSat, and astronomy entrepreneurship.  <br>- Recognized by **IASC** for contributions to near-Earth object and asteroid tracking.  <br>- Classified **2000+ galaxies** for Galaxy Cruise Project.  <br><br>📫 Let’s Connect<br>- 🌐 [LinkedIn](https://www.linkedin.com/in/muhammed-asharudheen-a-10b802213)  <br>- 💻 [GitHub](https://github.com/Asharu369)  <br>- ✉️ m.asharudheen@gmail.com  <br><br>---<br><br>✨ Always curious about the cosmos, building AI solutions for Earth and beyond.<br>
+# 💫 About Me
+
+## Hi, I'm Muhammed Asharudheen 👋
+
+I’m an **Integrated M.Tech Artificial Intelligence student at VIT Bhopal (2021–2026)** with a deep interest in **Machine Learning, Deep Learning, and their applications in Astronomy and Space Technology**.  
+
+🌌 My projects often merge AI with space sciences — from **predicting star sizes** and **segmenting lunar terrains** for rover safety, to **generating galaxy images** with advanced GANs. I’ve also worked on **solar flare prediction** using GOES-16 satellite data during my ML research internship.  
+
+---
+
+## 🚀 What I Work On
+- Machine Learning & Deep Learning (TensorFlow, PyTorch, scikit-learn)  
+- AI for Astronomy & Space Science (prediction, segmentation, generative models)  
+- Web apps with **FastAPI, Streamlit** for deploying ML models  
+- Data Visualization & Analytics (Matplotlib, Seaborn, Power BI, Tableau)  
+
+---
+
+## 🏆 Highlights
+- **Machine Learning Research Intern @ Spartificial** – focused on solar flare prediction  
+- **Space Tech Intern @ India Space Lab** – CanSat, CubeSat, and astronomy entrepreneurship  
+- Recognized by **IASC** for contributions to near-Earth object & asteroid tracking  
+- Classified **2000+ galaxies** for the Galaxy Cruise Project  
+
+---
+
+## 📫 Let’s Connect
+- 🌐 [LinkedIn](https://www.linkedin.com/in/muhammed-asharudheen-a-10b802213)  
+- 💻 [GitHub](https://github.com/Asharu369)  
+- ✉️ **m.asharudheen@gmail.com**  
+
+---
+
+✨ *Always curious about the cosmos, building AI solutions for Earth and beyond.*
 
 
 ## 🌐 Socials:
